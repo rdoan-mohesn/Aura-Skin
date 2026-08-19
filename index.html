@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preload" href="/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" type="image/svg+xml" href="/icon.png" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <link rel="apple-touch-icon" href="/icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Skin | Organic Skincare</title>
+    <style>
+      #boot-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 500;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        background: #f3eae1;
+        color: #2c241c;
+        font-family: Georgia, "Times New Roman", serif;
+      }
+
+      #boot-loader p {
+        margin: 0;
+        letter-spacing: 0.28em;
+        text-transform: uppercase;
+        font-size: 1.1rem;
+      }
+
+      #boot-loader em {
+        margin-top: 0.35rem;
+        color: #6a7d58;
+        font-size: 1.15rem;
+      }
+    </style>
+  </head>
+
+<body>
+  <div id="boot-loader" aria-live="polite" aria-label="Loading Aura Skin">
+    <p>Aura Skin</p>
+    <em>a quieter kind of glow</em>
+  </div>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

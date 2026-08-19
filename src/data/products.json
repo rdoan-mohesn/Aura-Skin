@@ -1,0 +1,1069 @@
+{
+  "brand": {
+    "name": "Aura Skin",
+    "tagline": "Organic Skincare",
+    "logo": "/logo.svg",
+    "logoPng": "/logo.png",
+    "icon": "/favicon.svg",
+    "iconPng": "/icon.png"
+  },
+  "currency": "USD",
+  "products": [
+    {
+      "id": "aura-001",
+      "sku": "AURA-VC-030",
+      "slug": "aura-glow-vitamin-c-serum",
+      "name": "Aura Glow Vitamin C Serum",
+      "image": "/images/products/serum-vitamin-c.jpg",
+      "gallery": [
+        "/images/products/serum-vitamin-c.jpg"
+      ],
+      "shortDescription": "Brightening 15% vitamin C serum for a luminous, even complexion.",
+      "description": "A lightweight organic serum with stabilized 15% vitamin C, ferulic acid, and citrus extracts. Fades dark spots, boosts collagen, and restores a healthy glow without irritation.",
+      "price": 42,
+      "compareAtPrice": 52,
+      "category": "Serums",
+      "skinTypes": [
+        "dull",
+        "normal",
+        "combination",
+        "dry"
+      ],
+      "concerns": [
+        "brightening",
+        "dark-spots",
+        "uneven-tone",
+        "anti-aging"
+      ],
+      "keyIngredients": [
+        "Vitamin C 15%",
+        "Ferulic Acid",
+        "Orange Extract",
+        "Hyaluronic Acid"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Sodium Ascorbyl Phosphate",
+        "Ferulic Acid",
+        "Citrus Aurantium Dulcis Extract",
+        "Sodium Hyaluronate",
+        "Glycerin",
+        "Aloe Barbadensis Leaf Juice",
+        "Tocopherol",
+        "Xanthan Gum"
+      ],
+      "volume": "30ml",
+      "rating": 4.8,
+      "reviewCount": 312,
+      "stock": 48,
+      "inStock": true,
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": true,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Apply 3–4 drops to clean dry skin in the morning. Follow with moisturizer and sunscreen.",
+      "benefits": [
+        "Brightens dull skin",
+        "Fades dark spots",
+        "Antioxidant protection",
+        "Supports collagen"
+      ],
+      "tags": [
+        "serum",
+        "vitamin-c",
+        "glow",
+        "morning"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 12
+    },
+    {
+      "id": "aura-002",
+      "sku": "AURA-HA-050",
+      "slug": "hydra-dew-hyaluronic-moisturizer",
+      "name": "Hydra Dew Hyaluronic Moisturizer",
+      "image": "/images/products/moisturizer-hyaluronic.jpg",
+      "gallery": [
+        "/images/products/moisturizer-hyaluronic.jpg"
+      ],
+      "shortDescription": "Cloud-light cream that floods skin with multi-weight hyaluronic acid.",
+      "description": "A daily organic moisturizer with three molecular weights of hyaluronic acid, squalane, and cucumber water. Locks in moisture for 24 hours while leaving a dewy, non-greasy finish.",
+      "price": 38,
+      "compareAtPrice": 46,
+      "category": "Moisturizers",
+      "skinTypes": [
+        "dry",
+        "normal",
+        "combination",
+        "dehydrated"
+      ],
+      "concerns": [
+        "hydration",
+        "plumping",
+        "dryness"
+      ],
+      "keyIngredients": [
+        "Hyaluronic Acid",
+        "Squalane",
+        "Cucumber Water",
+        "Shea Butter"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Sodium Hyaluronate",
+        "Squalane",
+        "Cucumis Sativus Fruit Water",
+        "Butyrospermum Parkii Butter",
+        "Glycerin",
+        "Ceramide NP",
+        "Panthenol"
+      ],
+      "volume": "50ml",
+      "rating": 4.7,
+      "reviewCount": 268,
+      "stock": 62,
+      "inStock": true,
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": true,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": false,
+      "howToUse": "Massage a pearl-sized amount onto face and neck morning and night after serum.",
+      "benefits": [
+        "24h hydration",
+        "Plumps fine lines",
+        "Dewy finish",
+        "Strengthens barrier"
+      ],
+      "tags": [
+        "moisturizer",
+        "hyaluronic",
+        "hydration",
+        "daily"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 18
+    },
+    {
+      "id": "aura-003",
+      "sku": "AURA-CL-150",
+      "slug": "pure-calm-gentle-cleanser",
+      "name": "Pure Calm Gentle Cleanser",
+      "image": "/images/products/cleanser-gentle.jpg",
+      "gallery": [
+        "/images/products/cleanser-gentle.jpg"
+      ],
+      "shortDescription": "Creamy oat and chamomile cleanser that removes makeup without stripping.",
+      "description": "A pH-balanced organic cream cleanser with colloidal oatmeal, chamomile, and glycerin. Melts away SPF and impurities while keeping the skin barrier calm and comfortable.",
+      "price": 24,
+      "compareAtPrice": 29,
+      "category": "Cleansers",
+      "skinTypes": [
+        "all",
+        "sensitive",
+        "dry"
+      ],
+      "concerns": [
+        "cleansing",
+        "sensitivity",
+        "redness"
+      ],
+      "keyIngredients": [
+        "Colloidal Oatmeal",
+        "Chamomile",
+        "Glycerin",
+        "Aloe Vera"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Avena Sativa Kernel Flour",
+        "Chamomilla Recutita Flower Extract",
+        "Glycerin",
+        "Aloe Barbadensis Leaf Juice",
+        "Coco-Glucoside",
+        "Panthenol"
+      ],
+      "volume": "150ml",
+      "rating": 4.9,
+      "reviewCount": 441,
+      "stock": 80,
+      "inStock": true,
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": true,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Massage onto damp skin for 30 seconds, then rinse with lukewarm water. Use morning and night.",
+      "benefits": [
+        "Removes makeup & SPF",
+        "Does not strip oils",
+        "Soothes redness",
+        "Barrier-friendly"
+      ],
+      "tags": [
+        "cleanser",
+        "gentle",
+        "sensitive",
+        "daily"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 18
+    },
+    {
+      "id": "aura-004",
+      "sku": "AURA-NC-050",
+      "slug": "moonlight-repair-night-cream",
+      "name": "Moonlight Repair Night Cream",
+      "image": "/images/products/night-cream.jpg",
+      "gallery": [
+        "/images/products/night-cream.jpg"
+      ],
+      "shortDescription": "Rich overnight cream with bakuchiol and peptides for visible renewal.",
+      "description": "A nourishing organic night cream that pairs plant retinol alternative bakuchiol with peptides and evening primrose oil. Softens wrinkles and repairs while you sleep.",
+      "price": 54,
+      "compareAtPrice": 64,
+      "category": "Moisturizers",
+      "skinTypes": [
+        "dry",
+        "mature",
+        "normal"
+      ],
+      "concerns": [
+        "anti-aging",
+        "wrinkles",
+        "overnight-repair"
+      ],
+      "keyIngredients": [
+        "Bakuchiol",
+        "Peptides",
+        "Evening Primrose Oil",
+        "Shea Butter"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Bakuchiol",
+        "Palmitoyl Tripeptide-1",
+        "Oenothera Biennis Oil",
+        "Butyrospermum Parkii Butter",
+        "Niacinamide",
+        "Ceramide NP",
+        "Tocopherol"
+      ],
+      "volume": "50ml",
+      "rating": 4.8,
+      "reviewCount": 197,
+      "stock": 35,
+      "inStock": true,
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": false,
+      "howToUse": "Apply a generous layer to face and neck as the last evening step. Avoid the immediate eye area.",
+      "benefits": [
+        "Softens wrinkles",
+        "Overnight repair",
+        "Retinol alternative",
+        "Deep nourishment"
+      ],
+      "tags": [
+        "night-cream",
+        "bakuchiol",
+        "anti-aging"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 12
+    },
+    {
+      "id": "aura-005",
+      "sku": "AURA-FO-030",
+      "slug": "golden-bloom-face-oil",
+      "name": "Golden Bloom Face Oil",
+      "image": "/images/products/face-oil.jpg",
+      "gallery": [
+        "/images/products/face-oil.jpg"
+      ],
+      "shortDescription": "Silky blend of rosehip, jojoba, and argan for radiant, supple skin.",
+      "description": "A cold-pressed facial oil blending organic rosehip, jojoba, argan, and golden jojoba unsaponifiables. Restores lipids, softens texture, and leaves a lit-from-within sheen.",
+      "price": 46,
+      "compareAtPrice": 55,
+      "category": "Oils",
+      "skinTypes": [
+        "dry",
+        "mature",
+        "normal"
+      ],
+      "concerns": [
+        "nourishment",
+        "glow",
+        "dryness",
+        "elasticity"
+      ],
+      "keyIngredients": [
+        "Rosehip Oil",
+        "Jojoba Oil",
+        "Argan Oil",
+        "Vitamin E"
+      ],
+      "ingredients": [
+        "Rosa Canina Fruit Oil",
+        "Simmondsia Chinensis Seed Oil",
+        "Argania Spinosa Kernel Oil",
+        "Tocopherol",
+        "Lavandula Angustifolia Oil"
+      ],
+      "volume": "30ml",
+      "rating": 4.6,
+      "reviewCount": 154,
+      "stock": 40,
+      "inStock": true,
+      "isFeatured": false,
+      "isNew": false,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Warm 3 drops between palms and press onto face at night, or mix one drop into moisturizer.",
+      "benefits": [
+        "Restores lipids",
+        "Soft glow",
+        "Improves elasticity",
+        "Non-comedogenic blend"
+      ],
+      "tags": [
+        "face-oil",
+        "organic",
+        "glow"
+      ],
+      "madeIn": "Morocco",
+      "shelfLifeMonths": 12
+    },
+    {
+      "id": "aura-006",
+      "sku": "AURA-SPF-50",
+      "slug": "daily-shield-spf-50",
+      "name": "Daily Shield Mineral SPF 50",
+      "image": "/images/products/sunscreen-spf50.jpg",
+      "gallery": [
+        "/images/products/sunscreen-spf50.jpg"
+      ],
+      "shortDescription": "Sheer mineral sunscreen with zinc oxide for everyday city and sun wear.",
+      "description": "A lightweight mineral SPF 50 with non-nano zinc oxide, green tea, and rice extract. Broad-spectrum UVA/UVB protection that blends clear on most skin tones and sits well under makeup.",
+      "price": 36,
+      "compareAtPrice": 42,
+      "category": "Sun Care",
+      "skinTypes": [
+        "all",
+        "sensitive",
+        "oily"
+      ],
+      "concerns": [
+        "sun-protection",
+        "prevention",
+        "photoaging"
+      ],
+      "keyIngredients": [
+        "Zinc Oxide 20%",
+        "Green Tea",
+        "Rice Extract",
+        "Niacinamide"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Zinc Oxide",
+        "Camellia Sinensis Leaf Extract",
+        "Oryza Sativa Extract",
+        "Niacinamide",
+        "Caprylic/Capric Triglyceride",
+        "Glycerin"
+      ],
+      "volume": "50ml",
+      "rating": 4.5,
+      "reviewCount": 289,
+      "stock": 55,
+      "inStock": true,
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": true,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Apply generously as the last morning step, 15 minutes before sun. Reapply every 2 hours outdoors.",
+      "benefits": [
+        "SPF 50 broad spectrum",
+        "No white cast",
+        "Makeup friendly",
+        "Reef-conscious minerals"
+      ],
+      "tags": [
+        "sunscreen",
+        "spf50",
+        "mineral",
+        "daily"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 12
+    },
+    {
+      "id": "aura-007",
+      "sku": "AURA-EYE-015",
+      "slug": "luminous-eye-cream",
+      "name": "Luminous Caffeine Eye Cream",
+      "image": "/images/products/eye-cream.jpg",
+      "gallery": [
+        "/images/products/eye-cream.jpg"
+      ],
+      "shortDescription": "Cooling eye cream that depuffs, brightens dark circles, and smooths fine lines.",
+      "description": "A feather-light organic eye cream with caffeine, cucumber, peptides, and niacinamide. Depuffs morning shadows and hydrates the delicate orbital area without heaviness.",
+      "price": 32,
+      "compareAtPrice": 39,
+      "category": "Eye Care",
+      "skinTypes": [
+        "all",
+        "tired",
+        "mature"
+      ],
+      "concerns": [
+        "dark-circles",
+        "puffiness",
+        "fine-lines"
+      ],
+      "keyIngredients": [
+        "Caffeine",
+        "Cucumber",
+        "Peptides",
+        "Niacinamide"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Caffeine",
+        "Cucumis Sativus Fruit Extract",
+        "Palmitoyl Tetrapeptide-7",
+        "Niacinamide",
+        "Sodium Hyaluronate",
+        "Glycerin"
+      ],
+      "volume": "15ml",
+      "rating": 4.6,
+      "reviewCount": 176,
+      "stock": 44,
+      "inStock": true,
+      "isFeatured": false,
+      "isNew": false,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Tap a rice-grain amount around the orbital bone morning and night with the ring finger.",
+      "benefits": [
+        "Reduces puffiness",
+        "Brightens dark circles",
+        "Hydrates fine lines",
+        "Fast-absorbing"
+      ],
+      "tags": [
+        "eye-cream",
+        "caffeine",
+        "brightening"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 12
+    },
+    {
+      "id": "aura-008",
+      "sku": "AURA-MSK-075",
+      "slug": "earth-clay-detox-mask",
+      "name": "Earth Clay Detox Mask",
+      "image": "/images/products/clay-mask.jpg",
+      "gallery": [
+        "/images/products/clay-mask.jpg"
+      ],
+      "shortDescription": "Kaolin and ghassoul clay mask that purifies pores without tightness.",
+      "description": "A weekly organic purifying mask with Moroccan ghassoul, kaolin, tea tree, and honey extract. Draws out excess sebum and congestion while aloe keeps skin comfortable.",
+      "price": 28,
+      "compareAtPrice": 34,
+      "category": "Masks",
+      "skinTypes": [
+        "oily",
+        "combination",
+        "acne-prone"
+      ],
+      "concerns": [
+        "pores",
+        "congestion",
+        "oil-control",
+        "acne"
+      ],
+      "keyIngredients": [
+        "Ghassoul Clay",
+        "Kaolin",
+        "Tea Tree",
+        "Aloe Vera"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Moroccan Lava Clay",
+        "Kaolin",
+        "Melaleuca Alternifolia Leaf Oil",
+        "Aloe Barbadensis Leaf Juice",
+        "Honey Extract",
+        "Glycerin"
+      ],
+      "volume": "75ml",
+      "rating": 4.7,
+      "reviewCount": 203,
+      "stock": 38,
+      "inStock": true,
+      "isFeatured": false,
+      "isNew": false,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": false,
+      "howToUse": "Apply a thin layer to dry T-zone or full face. Leave 8–10 minutes, then rinse. Use 1–2 times weekly.",
+      "benefits": [
+        "Unclogs pores",
+        "Matte finish",
+        "Calms breakouts",
+        "No overly dry feel"
+      ],
+      "tags": [
+        "mask",
+        "clay",
+        "detox",
+        "weekly"
+      ],
+      "madeIn": "Morocco",
+      "shelfLifeMonths": 18
+    },
+    {
+      "id": "aura-009",
+      "sku": "AURA-TN-120",
+      "slug": "rose-mist-balancing-toner",
+      "name": "Rose Mist Balancing Toner",
+      "image": "/images/products/toner-rose.jpg",
+      "gallery": [
+        "/images/products/toner-rose.jpg"
+      ],
+      "shortDescription": "Alcohol-free rosewater toner that restores pH and preps skin for serums.",
+      "description": "A refreshing organic mist of Damascus rose water, witch hazel, and panthenol. Rebalances after cleansing, reduces tightness, and layers beautifully under every treatment.",
+      "price": 22,
+      "compareAtPrice": 27,
+      "category": "Toners",
+      "skinTypes": [
+        "all",
+        "dry",
+        "sensitive",
+        "combination"
+      ],
+      "concerns": [
+        "balance",
+        "hydration",
+        "soothing"
+      ],
+      "keyIngredients": [
+        "Damask Rose Water",
+        "Witch Hazel",
+        "Panthenol",
+        "Glycerin"
+      ],
+      "ingredients": [
+        "Rosa Damascena Flower Water",
+        "Hamamelis Virginiana Water",
+        "Panthenol",
+        "Glycerin",
+        "Allantoin",
+        "Aqua"
+      ],
+      "volume": "120ml",
+      "rating": 4.8,
+      "reviewCount": 331,
+      "stock": 70,
+      "inStock": true,
+      "isFeatured": false,
+      "isNew": false,
+      "isBestseller": true,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Mist onto clean face or saturate a cotton pad and sweep. Follow with serum while skin is still damp.",
+      "benefits": [
+        "Restores pH",
+        "Preps for serums",
+        "Soothes tightness",
+        "Alcohol-free"
+      ],
+      "tags": [
+        "toner",
+        "rose",
+        "mist",
+        "daily"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 18
+    },
+    {
+      "id": "aura-010",
+      "sku": "AURA-EX-030",
+      "slug": "smooth-renew-aha-exfoliant",
+      "name": "Smooth Renew AHA Exfoliant",
+      "image": "/images/products/exfoliant-aha.jpg",
+      "gallery": [
+        "/images/products/exfoliant-aha.jpg"
+      ],
+      "shortDescription": "Gentle 8% lactic acid treatment for smoother texture and brighter tone.",
+      "description": "An organic leave-on exfoliant with 8% lactic acid, mandelic acid, and aloe. Dissolves dull cells, refines texture, and boosts glow without the grit of physical scrubs.",
+      "price": 34,
+      "compareAtPrice": 40,
+      "category": "Exfoliants",
+      "skinTypes": [
+        "normal",
+        "combination",
+        "dull",
+        "dry"
+      ],
+      "concerns": [
+        "texture",
+        "dullness",
+        "clogged-pores"
+      ],
+      "keyIngredients": [
+        "Lactic Acid 8%",
+        "Mandelic Acid",
+        "Aloe Vera",
+        "Green Tea"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Lactic Acid",
+        "Mandelic Acid",
+        "Aloe Barbadensis Leaf Juice",
+        "Camellia Sinensis Leaf Extract",
+        "Panthenol",
+        "Glycerin"
+      ],
+      "volume": "30ml",
+      "rating": 4.5,
+      "reviewCount": 142,
+      "stock": 29,
+      "inStock": true,
+      "isFeatured": false,
+      "isNew": true,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Use at night 2–3 times weekly after cleansing. Wait 10 minutes, then moisturize. Always wear SPF the next day.",
+      "benefits": [
+        "Smoother texture",
+        "Brighter tone",
+        "Unclogs pores",
+        "No physical grit"
+      ],
+      "tags": [
+        "exfoliant",
+        "aha",
+        "lactic",
+        "night"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 12
+    },
+    {
+      "id": "aura-011",
+      "sku": "AURA-LIP-012",
+      "slug": "soft-petal-lip-balm",
+      "name": "Soft Petal Nourishing Lip Balm",
+      "image": "/images/products/lip-balm.jpg",
+      "gallery": [
+        "/images/products/lip-balm.jpg"
+      ],
+      "shortDescription": "Cushiony balm with shea, cocoa butter, and rose oil for soft petals.",
+      "description": "An organic lip treatment that melts on contact. Shea, cocoa butter, beeswax, and damask rose oil seal in moisture and leave a natural petal sheen.",
+      "price": 12,
+      "compareAtPrice": 15,
+      "category": "Lips",
+      "skinTypes": [
+        "all",
+        "dry"
+      ],
+      "concerns": [
+        "dry-lips",
+        "nourishment"
+      ],
+      "keyIngredients": [
+        "Shea Butter",
+        "Cocoa Butter",
+        "Beeswax",
+        "Rose Oil"
+      ],
+      "ingredients": [
+        "Butyrospermum Parkii Butter",
+        "Theobroma Cacao Seed Butter",
+        "Cera Alba",
+        "Rosa Damascena Flower Oil",
+        "Tocopherol",
+        "Coconut Oil"
+      ],
+      "volume": "12g",
+      "rating": 4.9,
+      "reviewCount": 388,
+      "stock": 96,
+      "inStock": true,
+      "isFeatured": false,
+      "isNew": false,
+      "isBestseller": true,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": false,
+      "howToUse": "Swipe onto lips anytime. Use as an overnight mask with a thicker layer before bed.",
+      "benefits": [
+        "Instant softness",
+        "Overnight repair",
+        "Natural sheen",
+        "Travel friendly"
+      ],
+      "tags": [
+        "lip-balm",
+        "shea",
+        "rose"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 18
+    },
+    {
+      "id": "aura-012",
+      "sku": "AURA-BDY-200",
+      "slug": "silk-body-nectar",
+      "name": "Silk Body Nectar Lotion",
+      "image": "/images/products/body-lotion.jpg",
+      "gallery": [
+        "/images/products/body-lotion.jpg"
+      ],
+      "shortDescription": "Fast-absorbing body lotion with coconut milk and vanilla orchid.",
+      "description": "A sensorial organic body nectar with coconut milk, vanilla orchid, and oat oil. Melts into thirsty skin, leaving a silk finish and a quiet gourmand scent.",
+      "price": 26,
+      "compareAtPrice": 32,
+      "category": "Body",
+      "skinTypes": [
+        "all",
+        "dry"
+      ],
+      "concerns": [
+        "body-hydration",
+        "dryness",
+        "softness"
+      ],
+      "keyIngredients": [
+        "Coconut Milk",
+        "Oat Oil",
+        "Shea Butter",
+        "Vanilla Orchid"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Cocos Nucifera Fruit Extract",
+        "Avena Sativa Kernel Oil",
+        "Butyrospermum Parkii Butter",
+        "Vanilla Planifolia Flower Extract",
+        "Glycerin"
+      ],
+      "volume": "200ml",
+      "rating": 4.7,
+      "reviewCount": 219,
+      "stock": 51,
+      "inStock": true,
+      "isFeatured": false,
+      "isNew": false,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Apply to damp skin after bathing, focusing on elbows, knees, and dry patches.",
+      "benefits": [
+        "Silky finish",
+        "Fast absorbing",
+        "Comforts dry skin",
+        "Subtle vanilla scent"
+      ],
+      "tags": [
+        "body",
+        "lotion",
+        "coconut"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 18
+    },
+    {
+      "id": "aura-013",
+      "sku": "AURA-CER-050",
+      "slug": "barrier-restore-ceramide-cream",
+      "name": "Barrier Restore Ceramide Cream",
+      "image": "/images/products/ceramide-cream.jpg",
+      "gallery": [
+        "/images/products/ceramide-cream.jpg"
+      ],
+      "shortDescription": "Rescue cream with a 5-ceramide complex for a resilient skin barrier.",
+      "description": "A rich organic barrier cream with five ceramides, cholesterol, and fatty acids in skin-identical ratios. Ideal after actives, weather stress, or for chronically dry, tight skin.",
+      "price": 48,
+      "compareAtPrice": 58,
+      "category": "Moisturizers",
+      "skinTypes": [
+        "dry",
+        "sensitive",
+        "compromised"
+      ],
+      "concerns": [
+        "barrier-repair",
+        "dryness",
+        "sensitivity",
+        "redness"
+      ],
+      "keyIngredients": [
+        "5-Ceramide Complex",
+        "Cholesterol",
+        "Fatty Acids",
+        "Centella"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Ceramide NP",
+        "Ceramide AP",
+        "Ceramide EOP",
+        "Cholesterol",
+        "Phytosphingosine",
+        "Centella Asiatica Extract",
+        "Glycerin"
+      ],
+      "volume": "50ml",
+      "rating": 4.8,
+      "reviewCount": 164,
+      "stock": 33,
+      "inStock": true,
+      "isFeatured": true,
+      "isNew": true,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Apply morning and night as the last skincare step, especially after exfoliants or retinoids.",
+      "benefits": [
+        "Repairs barrier",
+        "Reduces tightness",
+        "Calms redness",
+        "Locks moisture"
+      ],
+      "tags": [
+        "ceramides",
+        "barrier",
+        "repair"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 12
+    },
+    {
+      "id": "aura-014",
+      "sku": "AURA-PS-030",
+      "slug": "green-tea-pore-serum",
+      "name": "Green Tea Pore Refining Serum",
+      "image": "/images/products/pore-serum.jpg",
+      "gallery": [
+        "/images/products/pore-serum.jpg"
+      ],
+      "shortDescription": "Niacinamide and green tea serum that blurs pores and controls shine.",
+      "description": "A water-light organic serum with 10% niacinamide, green tea polyphenols, and zinc PCA. Minimizes the look of pores, evens tone, and keeps oil in check throughout the day.",
+      "price": 36,
+      "compareAtPrice": 44,
+      "category": "Serums",
+      "skinTypes": [
+        "oily",
+        "combination",
+        "acne-prone"
+      ],
+      "concerns": [
+        "pores",
+        "oil-control",
+        "uneven-tone",
+        "acne"
+      ],
+      "keyIngredients": [
+        "Niacinamide 10%",
+        "Green Tea",
+        "Zinc PCA",
+        "Witch Hazel"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Niacinamide",
+        "Camellia Sinensis Leaf Extract",
+        "Zinc PCA",
+        "Hamamelis Virginiana Water",
+        "Sodium Hyaluronate",
+        "Glycerin"
+      ],
+      "volume": "30ml",
+      "rating": 4.6,
+      "reviewCount": 221,
+      "stock": 47,
+      "inStock": true,
+      "isFeatured": false,
+      "isNew": true,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Apply 4 drops after toner morning and night. Layer moisturizer on top. Pair with Daily Shield SPF by day.",
+      "benefits": [
+        "Visibly refined pores",
+        "Controls shine",
+        "Evens skin tone",
+        "Lightweight"
+      ],
+      "tags": [
+        "serum",
+        "niacinamide",
+        "pores"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 12
+    },
+    {
+      "id": "aura-015",
+      "sku": "AURA-CEN-020",
+      "slug": "calming-centella-ampoule",
+      "name": "Calming Centella Ampoule",
+      "image": "/images/products/centella-ampoule.jpg",
+      "gallery": [
+        "/images/products/centella-ampoule.jpg"
+      ],
+      "shortDescription": "High-strength centella ampoule that cools redness and supports healing.",
+      "description": "A concentrated organic ampoule with madecassoside, asiaticoside, and panthenol. Designed for reactive, post-acne, or post-procedure-feeling skin that needs quiet recovery.",
+      "price": 40,
+      "compareAtPrice": 48,
+      "category": "Serums",
+      "skinTypes": [
+        "sensitive",
+        "irritated",
+        "acne-prone",
+        "all"
+      ],
+      "concerns": [
+        "redness",
+        "soothing",
+        "recovery",
+        "acne-marks"
+      ],
+      "keyIngredients": [
+        "Madecassoside",
+        "Asiaticoside",
+        "Panthenol",
+        "Beta-Glucan"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Centella Asiatica Extract",
+        "Madecassoside",
+        "Asiaticoside",
+        "Panthenol",
+        "Beta-Glucan",
+        "Allantoin"
+      ],
+      "volume": "20ml",
+      "rating": 4.9,
+      "reviewCount": 118,
+      "stock": 26,
+      "inStock": true,
+      "isFeatured": true,
+      "isNew": true,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "Apply 2–3 drops to areas of redness after cleansing. Can be used morning and night under moisturizer.",
+      "benefits": [
+        "Cools redness",
+        "Supports healing",
+        "Lightweight gel texture",
+        "Layers under anything"
+      ],
+      "tags": [
+        "centella",
+        "ampoule",
+        "soothing"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 12
+    },
+    {
+      "id": "aura-016",
+      "sku": "AURA-SLP-075",
+      "slug": "overnight-glow-sleeping-mask",
+      "name": "Overnight Glow Sleeping Mask",
+      "image": "/images/products/sleeping-mask.jpg",
+      "gallery": [
+        "/images/products/sleeping-mask.jpg"
+      ],
+      "shortDescription": "Leave-on overnight mask that wakes skin plump, dewy, and rested.",
+      "description": "A jelly-cream organic sleeping mask with hyaluronic acid, niacinamide, and night-blooming jasmine. Seals treatments, prevents overnight water loss, and gives a glass-skin morning look.",
+      "price": 44,
+      "compareAtPrice": 52,
+      "category": "Masks",
+      "skinTypes": [
+        "dry",
+        "normal",
+        "dull",
+        "dehydrated"
+      ],
+      "concerns": [
+        "overnight-hydration",
+        "glow",
+        "plumping"
+      ],
+      "keyIngredients": [
+        "Hyaluronic Acid",
+        "Niacinamide",
+        "Night Jasmine",
+        "Squalane"
+      ],
+      "ingredients": [
+        "Aqua",
+        "Sodium Hyaluronate",
+        "Niacinamide",
+        "Jasminum Sambac Flower Extract",
+        "Squalane",
+        "Glycerin",
+        "Betaine"
+      ],
+      "volume": "75ml",
+      "rating": 4.7,
+      "reviewCount": 187,
+      "stock": 31,
+      "inStock": true,
+      "isFeatured": true,
+      "isNew": true,
+      "isBestseller": false,
+      "isOrganic": true,
+      "isCrueltyFree": true,
+      "isVegan": true,
+      "howToUse": "As the last evening step, apply a generous layer and leave on overnight. Rinse in the morning if needed.",
+      "benefits": [
+        "Morning plumpness",
+        "Seals moisture",
+        "Glass-skin glow",
+        "No-rinse formula"
+      ],
+      "tags": [
+        "sleeping-mask",
+        "overnight",
+        "glow"
+      ],
+      "madeIn": "UAE",
+      "shelfLifeMonths": 12
+    }
+  ]
+}

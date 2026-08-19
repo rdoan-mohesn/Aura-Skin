@@ -1,0 +1,97 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.35rem;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(232, 212, 176, 0.45) 0%, transparent 62%),
+    #f3eae1;
+}
+
+.loader__seal {
+  width: 148px;
+  height: 148px;
+  margin-bottom: 0.8rem;
+  color: var(--color-gold);
+  animation: loader-spin 16s linear infinite;
+}
+
+.loader__seal svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.loader__seal circle {
+  fill: none;
+  stroke: rgba(198, 163, 106, 0.45);
+  stroke-width: 1;
+}
+
+.loader__seal text {
+  fill: var(--color-olive);
+  font-size: 14.5px;
+  letter-spacing: 3.4px;
+  font-family: var(--font-body);
+}
+
+.loader p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.loader em {
+  color: var(--color-olive);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.loader__bar {
+  display: block;
+  width: 7.5rem;
+  height: 1px;
+  margin-top: 1.4rem;
+  background: rgba(198, 163, 106, 0.22);
+  overflow: hidden;
+}
+
+.loader__bar::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--color-gold);
+  transform: translateX(-100%);
+  animation: loader-bar 0.8s linear forwards;
+}
+
+@keyframes loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loader-bar {
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader__seal,
+  .loader__bar::after {
+    animation: none;
+  }
+
+  .loader__bar::after {
+    transform: none;
+  }
+}
